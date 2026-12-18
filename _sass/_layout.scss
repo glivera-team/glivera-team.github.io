@@ -274,3 +274,19 @@
     background:white;
     border-radius:10px;
 }
+
+.full-version {
+    margin:2rem 0 0;
+    padding:15px 20px;
+    background:white;
+    border-left:4px solid $brand-color;
+    border-radius:4px;
+
+    p {
+        margin:0 0 .5rem;
+    }
+
+    p:last-child {
+        margin:0;
+    }
+}

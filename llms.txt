@@ -1,0 +1,16 @@
+# Glivera Team notes
+
+> Glivera Team (glivera-team.com) builds business automations and AI chatbots for small and medium businesses at a fixed price. Studio in Mukachevo, Ukraine, working since 2013. This blog holds short notes on how we work; each links to the full article on glivera-team.com.
+
+## Notes
+
+- [Our own agency runs on three automations](https://glivera-team.github.io/notes/2026/12/18/our-agency-runs-on-three-automations.html): how we run leads, content and operations on our own builds, with a person approving every output.
+- [Why automations fail without telling you](https://glivera-team.github.io/notes/2026/12/18/why-automations-fail-without-telling-you.html): silent failures and the monitoring that catches them.
+- [Five questions before hiring an automation builder](https://glivera-team.github.io/notes/2026/12/18/five-questions-before-hiring-an-automation-builder.html): price, ownership, documentation, support, track record.
+- [Reselling automation: four client-data questions](https://glivera-team.github.io/notes/2026/12/18/reselling-automation-four-client-data-questions.html): where data lives, who owns the code, who has access, how clients are isolated.
+- [Before an AI assistant touches your CRM](https://glivera-team.github.io/notes/2026/12/18/before-an-ai-assistant-touches-your-crm.html): the data check that comes before connecting an assistant.
+
+## Main site
+
+- [glivera-team.com](https://glivera-team.com/): services, case studies and articles.
+- [Fixed prices](https://glivera-team.com/pricing/)

@@ -5,11 +5,13 @@ lang: en
 
 <div class="home">
 
-    <h1 class="page-heading">Posts</h1>
+    <h1 class="page-heading">Notes</h1>
+
+    <p>Glivera Team (<a href="https://glivera-team.com/">glivera-team.com</a>) builds business automations and AI chatbots for small and medium businesses at a fixed price. Short notes on how we work, with a link to the full article on our main site.</p>
 
     <ul class="post-list">
         {% for post in site.posts %}
-        {% if post.lang contains 'en' %}
+        {% if post.lang contains 'en' and post.categories contains 'notes' %}
         <li>
             <span class="post-meta">{{ post.date | date: "%d.%m.%Y" }}</span>
 
@@ -17,6 +19,24 @@ lang: en
                 <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
             </h2>
         </li>
+        {% endif %}
+        {% endfor %}
+    </ul>
+
+    <h1 class="page-heading">Archive: front-end articles, 2015 to 2019</h1>
+
+    <ul class="post-list">
+        {% for post in site.posts %}
+        {% if post.lang contains 'en' %}
+        {% unless post.categories contains 'notes' %}
+        <li>
+            <span class="post-meta">{{ post.date | date: "%d.%m.%Y" }}</span>
+
+            <h2>
+                <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
+            </h2>
+        </li>
+        {% endunless %}
         {% endif %}
         {% endfor %}
     </ul>

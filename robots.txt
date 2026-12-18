@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://glivera-team.github.io/sitemap.xml
