@@ -9,7 +9,7 @@ Jekyll blog of Glivera Team (glivera-team.com), covering business automations an
 | File | Purpose |
 |------|---------|
 | `_config.yml` | Site config: url https://glivera-team.github.io, plugins jekyll-sitemap and jekyll-seo-tag |
-| `_includes/head.html` | On `/` and `/en/` prints its own short `<title>` (site.title, or site.title_en on /en/) and calls `{% seo title=false %}`; elsewhere plain `{% seo %}`. Also renders a a site-wide Organization JSON-LD pointing to glivera-team.com (no sameAs) |
+| `_includes/head.html` | On `/` and `/en/` prints its own short `<title>` (site.title) and calls `{% seo title=false %}`; elsewhere plain `{% seo %}`. Also renders a a site-wide Organization JSON-LD pointing to glivera-team.com (no sameAs) |
 | `_includes/header.html` | Site header partial |
 | `_layouts/post.html` | Post layout; when `full_url` is set it renders the visible "Read the full version on glivera-team.com" and pricing link block |
 | `_layouts/default.html` | Base page layout |
