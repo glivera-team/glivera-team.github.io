@@ -8,13 +8,12 @@
 # Site settings
 title: Блог команды glivera-team о верстке
 title_en: Glivera-team frontend blog
-email: glivera28@gmail.com
+email: hello@glivera-team.com
 description: Статьи для html-верстальщиков и frontend-разработчиков
 keywords: "html,css,javascript,верстка,frontend,jade,sass,gulp"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "http://glivera-team.github.io" # the base hostname & protocol for your site
-twitter_username: jekyllrb
-github_username:  jekyll
+github_username: glivera-team
 
 # Build settings
 markdown: kramdown
