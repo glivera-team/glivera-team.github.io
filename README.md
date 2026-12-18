@@ -9,7 +9,7 @@ Jekyll blog of Glivera Team (glivera-team.com), covering business automations an
 | File | Purpose |
 |------|---------|
 | `_config.yml` | Site config: url https://glivera-team.github.io, plugins jekyll-sitemap and jekyll-seo-tag |
-| `_includes/head.html` | Renders the `{% seo %}` tag plus a site-wide Organization JSON-LD pointing to glivera-team.com (no sameAs) |
+| `_includes/head.html` | On `/` and `/en/` prints its own short `<title>` (site.title, or site.title_en on /en/) and calls `{% seo title=false %}`; elsewhere plain `{% seo %}`. Also renders a a site-wide Organization JSON-LD pointing to glivera-team.com (no sameAs) |
 | `_includes/header.html` | Site header partial |
 | `_layouts/post.html` | Post layout; when `full_url` is set it renders the visible "Read the full version on glivera-team.com" and pricing link block |
 | `_layouts/default.html` | Base page layout |
@@ -28,7 +28,7 @@ GitHub Pages builds and publishes on push to master. There is no GitHub Actions 
 
 - Posts must not carry rel=canonical to glivera-team.com; each post is self-canonical via jekyll-seo-tag.
 - Because of the `notes` category, post URLs follow the default permalink `/notes/YYYY/MM/DD/slug.html`; `llms.txt` lists these URLs, so keep them in sync.
-- Site title and description in `_config.yml` are still the old front-end wording, pending a founder decision.
+- jekyll-seo-tag appends site.description to the home `<title>` (~230 chars); `head.html` suppresses it on `/` and `/en/` only. Other pages keep `Page | site.title`. Verified 2026-12-18 with github-pages 233.
 - The Gemfile only lists jekyll-admin and is not used by GitHub Pages. A local check needs the github-pages gem; it was built on 2026-12-18 in a ruby:3.1 container with github-pages 233, without the Gemfile.
 - Do not link glivera-team.com and glivera.com to each other in JSON-LD.
 - `about.md` and `about_eng.md` still say front-end agency; `about.md` is handled separately.

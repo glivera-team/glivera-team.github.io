@@ -3,8 +3,8 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  {% if page.url == '/' %}
-  <title>{{ site.title | escape }}</title>
+  {% if page.url == '/' or page.url == '/en/' %}
+  <title>{% if page.url == '/en/' and site.title_en %}{{ site.title_en | escape }}{% else %}{{ site.title | escape }}{% endif %}</title>
   {% seo title=false %}
   {% else %}
   {% seo %}
